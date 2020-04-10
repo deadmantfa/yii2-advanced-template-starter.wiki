@@ -40,8 +40,7 @@ Here you will set up local development enviroment
 	* `<your-admin-role>` - Admin Role name eg. god, superadmin, etc
 
 ### 3e. Goto the root folder of the project
-### 3f. Run commands
-* `vagrant plugin install vagrant-hostmanager`
+### 3f. Run command
 * `vagrant up`
 
 For more information on Yii2 Vagrant Setup (For windows users) - Go [Here](https://www.yiiframework.com/extension/yiisoft/yii2-app-advanced/doc/guide/2.0/en/start-installation)
