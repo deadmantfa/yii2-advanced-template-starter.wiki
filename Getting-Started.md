@@ -36,7 +36,7 @@ Here you will set up local development enviroment
 	* `<your-test-database-name>` - Database name which will be used for automated testing (use underscore and not hypens)
 	* `<your-admin-email-id>` - Admin email
 	* `<your-admin-username>` - Admin username
-	* `<your-admin-password>` - Admin Password _(Do not use special chars)_
+	* `<your-admin-password>` - Admin Password _(Do not use special chars and should be 6 chars long)_
 	* `<your-admin-role>` - Admin Role name eg. god, superadmin, etc
 
 ### 3e. Goto the root folder of the project
