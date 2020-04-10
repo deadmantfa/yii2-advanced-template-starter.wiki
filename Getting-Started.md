@@ -1,5 +1,3 @@
-# Getting Started
-
 Below you will find all the step by step information for using the template in your project
 
 ## 1. Use the template
