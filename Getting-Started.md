@@ -44,3 +44,7 @@ Here you will set up local development enviroment
 * `vagrant up`
 
 For more information on Yii2 Vagrant Setup (For windows users) - Go [Here](https://www.yiiframework.com/extension/yiisoft/yii2-app-advanced/doc/guide/2.0/en/start-installation)
+
+## 4. Follow the on-screen instructions
+Eg.
+[![after-install.png](https://i.postimg.cc/NGD3nDwz/after-install.png)](https://postimg.cc/WtDYFMzG)
