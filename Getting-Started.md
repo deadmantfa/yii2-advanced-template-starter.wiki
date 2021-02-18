@@ -2,6 +2,11 @@ Below you will find all the step by step information for using the template in y
 
 _Do note that these step take time to finish it depends on you internet connection_
 
+#Composer Way
+`composer create-project deadmantfa/yii2-advanced-template-starter`
+
+#Github Way
+
 ## 1. Use the template
 You can use the traditional way of cloning or downloading the project, or you could use the GitHub use template feature.
 
