@@ -20,15 +20,16 @@ _This will create a new repo for you and get all template there without any of t
 ## 2. Clone your new template generated repo
 * Using your own method now you can clone the newly created repo to your local machine
 
-## 3. Initial Setup for local development
+# Setting up the project
+## 1. Initial Setup for local development
 
 Here you will set up local development enviroment
 
-### 3a. Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
-### 3b. Install [Vagrant](https://www.vagrantup.com/downloads.html)
-### 3c. Create GitHub personal API Token
+### 1a. Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+### 1b. Install [Vagrant](https://www.vagrantup.com/downloads.html)
+### 1c. Create GitHub personal API Token
 * Generate token (https://github.com/settings/tokens) - [Read More](https://github.com/blog/1509-personal-api-tokens) 
-### 3d. Configure the project
+### 1d. Configure the project
 * Goto the project folder
 * Goto `vagrant/config` folder
 * Run `cp vagrant-local.example.yml vagrant-local.yml`
@@ -44,12 +45,12 @@ Here you will set up local development enviroment
 	* `<your-admin-password>` - Admin Password _(Do not use special chars and should be 6 chars long)_
 	* `<your-admin-role>` - Admin Role name eg. god, superadmin, etc
 
-### 3e. Goto the root folder of the project
-### 3f. Run command
+### 1e. Goto the root folder of the project
+### 1f. Run command
 * `vagrant up`
 
 For more information on Yii2 Vagrant Setup (For windows users) - Go [Here](https://www.yiiframework.com/extension/yiisoft/yii2-app-advanced/doc/guide/2.0/en/start-installation)
 
-## 4. Follow the on-screen instructions
+## 2. Follow the on-screen instructions
 Eg.
 [![after-install.png](https://i.postimg.cc/NGD3nDwz/after-install.png)](https://postimg.cc/WtDYFMzG)
